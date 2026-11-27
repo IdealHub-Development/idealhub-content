@@ -1,5 +1,27 @@
 [
   {
+    "slug": "jernih-residence",
+    "title": "Jernih Residence Warm Timber Haven",
+    "category": "Kondominium",
+    "location": "Kajang, Selangor",
+    "cost": "RM 56,450",
+    "datePublished": "2026-11-27",
+    "excerpt": "Sebuah unit 850 kps, tiga bilik tidur dan dua bilik air di Jernih Residence, Kajang, dibina dengan kayu tersuai sepenuhnya — dapur penuh tinggi, kabinet media dan tempat makan terbina dalam, tiga bilik tidur lengkap serta penghawa dingin di setiap bilik, disiapkan turnkey dalam bajet RM 56,450 merangkumi semua.",
+    "thumbnail": "https://raw.githubusercontent.com/IdealHub-Development/idealhub-content/main/renovation/en/case-studies/jernih-residence/images/living-room.webp",
+    "tags": [
+      "Kayu Tersuai",
+      "Walnut Hangat & Krim",
+      "Perabot Turnkey"
+    ],
+    "featured": true,
+    "order": 1,
+    "status": "published",
+    "buildingName": "Jernih Residence",
+    "beds": 3,
+    "baths": 2,
+    "footerText": "**Perabot Turnkey**"
+  },
+  {
     "slug": "duta-park",
     "title": "Duta Park Warm Contemporary Haven",
     "category": "Kondominium",
@@ -14,7 +36,7 @@
       "Perabot Turnkey"
     ],
     "featured": true,
-    "order": 1,
+    "order": 2,
     "status": "published",
     "buildingName": "Duta Park Residences",
     "beds": 2,
@@ -36,7 +58,7 @@
       "Kediaman Kompak"
     ],
     "featured": true,
-    "order": 2,
+    "order": 3,
     "status": "published",
     "buildingName": "Astrum Ampang",
     "beds": 1,
@@ -58,7 +80,7 @@
       "Studio"
     ],
     "featured": true,
-    "order": 3,
+    "order": 4,
     "status": "published",
     "buildingName": "Astrum Ampang",
     "beds": 1,
@@ -80,7 +102,7 @@
       "Kediaman Kompak"
     ],
     "featured": true,
-    "order": 4,
+    "order": 5,
     "status": "published",
     "buildingName": "Astrum Ampang",
     "beds": 1,
@@ -103,7 +125,7 @@
       "Sungai Long"
     ],
     "featured": true,
-    "order": 5,
+    "order": 6,
     "status": "published",
     "buildingName": "Alstonia Residence",
     "beds": 3,
@@ -125,7 +147,7 @@
       "Pengoptimuman Ruang"
     ],
     "featured": true,
-    "order": 6,
+    "order": 7,
     "status": "published",
     "buildingName": "Majestic Residence",
     "beds": 1,
@@ -147,7 +169,7 @@
       "Pelaburan Sewaan"
     ],
     "featured": true,
-    "order": 7,
+    "order": 8,
     "status": "published",
     "buildingName": "Sunway Belfield",
     "beds": 3,
@@ -169,7 +191,7 @@
       "Kediaman Sendiri"
     ],
     "featured": true,
-    "order": 8,
+    "order": 9,
     "status": "published",
     "buildingName": "Plaza Rah",
     "beds": 3,
@@ -191,7 +213,7 @@
       "Pelaburan Sewaan"
     ],
     "featured": true,
-    "order": 9,
+    "order": 10,
     "status": "published",
     "buildingName": "Sri Kesidang",
     "beds": 2,
@@ -213,7 +235,7 @@
       "Walnut Gelap"
     ],
     "featured": true,
-    "order": 10,
+    "order": 11,
     "status": "published",
     "buildingName": "Sanderling Lakefront",
     "beds": 3,
@@ -235,7 +257,7 @@
       "Berperabot Lengkap"
     ],
     "featured": true,
-    "order": 11,
+    "order": 12,
     "status": "published",
     "buildingName": "One Equine",
     "beds": 3,
@@ -258,7 +280,7 @@
       "Pelaburan Hasil Tinggi"
     ],
     "featured": true,
-    "order": 12,
+    "order": 13,
     "status": "published",
     "buildingName": "Anya @ Shorea Park",
     "beds": 2,
@@ -280,7 +302,7 @@
       "Homestay"
     ],
     "featured": true,
-    "order": 13,
+    "order": 14,
     "status": "published",
     "buildingName": "Regency Tanjung Tuan",
     "beds": 2,
@@ -302,7 +324,7 @@
       "Tona Bumi Hangat"
     ],
     "featured": true,
-    "order": 14,
+    "order": 15,
     "status": "published",
     "buildingName": "Pavillion Ceylon",
     "beds": 2,
@@ -324,7 +346,7 @@
       "Wainscoting"
     ],
     "featured": true,
-    "order": 15,
+    "order": 16,
     "status": "published",
     "buildingName": "Henna Residensi",
     "beds": 2,
@@ -347,7 +369,7 @@
       "Neutral Bumi"
     ],
     "featured": true,
-    "order": 16,
+    "order": 17,
     "status": "published",
     "buildingName": "Dorsett Waterfront",
     "beds": 1,
@@ -370,7 +392,7 @@
       "Pemandangan Petronas"
     ],
     "featured": true,
-    "order": 17,
+    "order": 18,
     "status": "published",
     "buildingName": "Legasi Kampung Bharu",
     "beds": 3,

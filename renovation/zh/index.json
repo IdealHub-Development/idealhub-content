@@ -1,5 +1,27 @@
 [
   {
+    "slug": "jernih-residence",
+    "title": "Jernih Residence 温润木作雅居",
+    "category": "共管公寓",
+    "location": "加影（Kajang）, 雪兰莫",
+    "cost": "RM 56,450",
+    "datePublished": "2026-11-27",
+    "excerpt": "Jernih Residence（加影）一套 850 平方英尺、三房两卫单位，以全屋定制木作打造 — 通顶厨房、嵌入式电视柜与餐区木作、三间卧室整体木作，以及全屋空调，全包预算 RM 56,450 拎包入住。",
+    "thumbnail": "https://raw.githubusercontent.com/IdealHub-Development/idealhub-content/main/renovation/en/case-studies/jernih-residence/images/living-room.webp",
+    "tags": [
+      "定制木作",
+      "温潤胡桃木与奶油色",
+      "拎包入住家具"
+    ],
+    "featured": true,
+    "order": 1,
+    "status": "published",
+    "buildingName": "Jernih Residence",
+    "beds": 3,
+    "baths": 2,
+    "footerText": "**拎包入住配置**"
+  },
+  {
     "slug": "duta-park",
     "title": "Duta Park 温润当代雅居",
     "category": "共管公寓",
@@ -14,7 +36,7 @@
       "拎包入住家具"
     ],
     "featured": true,
-    "order": 1,
+    "order": 2,
     "status": "published",
     "buildingName": "Duta Park Residences",
     "beds": 2,
@@ -36,7 +58,7 @@
       "紧凑生活"
     ],
     "featured": true,
-    "order": 2,
+    "order": 3,
     "status": "published",
     "buildingName": "Astrum Ampang",
     "beds": 1,
@@ -58,7 +80,7 @@
       "单间"
     ],
     "featured": true,
-    "order": 3,
+    "order": 4,
     "status": "published",
     "buildingName": "Astrum Ampang",
     "beds": 1,
@@ -80,7 +102,7 @@
       "紧凑生活"
     ],
     "featured": true,
-    "order": 4,
+    "order": 5,
     "status": "published",
     "buildingName": "Astrum Ampang",
     "beds": 1,
@@ -103,7 +125,7 @@
       "双溪龙"
     ],
     "featured": true,
-    "order": 5,
+    "order": 6,
     "status": "published",
     "buildingName": "Alstonia Residence",
     "beds": 3,
@@ -125,7 +147,7 @@
       "空间优化"
     ],
     "featured": true,
-    "order": 6,
+    "order": 7,
     "status": "published",
     "buildingName": "Majestic Residence",
     "beds": 1,
@@ -147,7 +169,7 @@
       "租赁投资"
     ],
     "featured": true,
-    "order": 7,
+    "order": 8,
     "status": "published",
     "buildingName": "Sunway Belfield",
     "beds": 3,
@@ -169,7 +191,7 @@
       "自住"
     ],
     "featured": true,
-    "order": 8,
+    "order": 9,
     "status": "published",
     "buildingName": "Plaza Rah",
     "beds": 3,
@@ -191,7 +213,7 @@
       "租赁投资"
     ],
     "featured": true,
-    "order": 9,
+    "order": 10,
     "status": "published",
     "buildingName": "Sri Kesidang",
     "beds": 2,
@@ -213,7 +235,7 @@
       "深胡桃木"
     ],
     "featured": true,
-    "order": 10,
+    "order": 11,
     "status": "published",
     "buildingName": "Sanderling Lakefront",
     "beds": 3,
@@ -235,7 +257,7 @@
       "全家具"
     ],
     "featured": true,
-    "order": 11,
+    "order": 12,
     "status": "published",
     "buildingName": "One Equine",
     "beds": 3,
@@ -258,7 +280,7 @@
       "高收益投资"
     ],
     "featured": true,
-    "order": 12,
+    "order": 13,
     "status": "published",
     "buildingName": "Anya @ Shorea Park",
     "beds": 2,
@@ -280,7 +302,7 @@
       "民宿"
     ],
     "featured": true,
-    "order": 13,
+    "order": 14,
     "status": "published",
     "buildingName": "Regency Tanjung Tuan",
     "beds": 2,
@@ -302,7 +324,7 @@
       "温暖大地色调"
     ],
     "featured": true,
-    "order": 14,
+    "order": 15,
     "status": "published",
     "buildingName": "Pavillion Ceylon",
     "beds": 2,
@@ -324,7 +346,7 @@
       "护墙板"
     ],
     "featured": true,
-    "order": 15,
+    "order": 16,
     "status": "published",
     "buildingName": "Henna Residensi",
     "beds": 2,
@@ -347,7 +369,7 @@
       "大地中性色调"
     ],
     "featured": true,
-    "order": 16,
+    "order": 17,
     "status": "published",
     "buildingName": "Dorsett Waterfront",
     "beds": 1,
@@ -370,7 +392,7 @@
       "双子塔景观"
     ],
     "featured": true,
-    "order": 17,
+    "order": 18,
     "status": "published",
     "buildingName": "Legasi Kampung Bharu",
     "beds": 3,
