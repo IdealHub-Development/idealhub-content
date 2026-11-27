@@ -1,0 +1,1 @@
+{"name":"defect-check-pdf-build","private":true,"type":"module","dependencies":{"pdf-lib":"^1.17.1","pdf-to-img":"^7.0.1"}}
