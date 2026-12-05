@@ -49,7 +49,7 @@ cta:
   subtitle: Upload your signed tenancy agreement and IdealHub handles the assessment, payment and certificate.
   primary:
     label: Start e-stamping
-    href: https://estamp.idealhub.com/app/register?utm_source=idealhub.com&utm_medium=estamp_services&utm_campaign=estamp_crosssell
+    href: https://estamp.idealhub.com/en?utm_source=idealhub.com&utm_medium=estamp_services&utm_campaign=estamp_crosssell
   secondary:
     label: Talk to us
     href: /contact-us

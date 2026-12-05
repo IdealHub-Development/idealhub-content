@@ -49,7 +49,7 @@ cta:
   subtitle: 上传已签署的租约，IdealHub 负责评估、付款和证书。
   primary:
     label: 开始电子印花
-    href: https://estamp.idealhub.com/app/register?utm_source=idealhub.com&utm_medium=estamp_services&utm_campaign=estamp_crosssell
+    href: https://estamp.idealhub.com/zh?utm_source=idealhub.com&utm_medium=estamp_services&utm_campaign=estamp_crosssell
   secondary:
     label: 联系我们
     href: /contact-us

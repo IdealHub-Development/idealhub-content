@@ -49,7 +49,7 @@ cta:
   subtitle: Muat naik perjanjian sewa yang ditandatangani dan IdealHub mengendalikan penilaian, pembayaran dan sijil.
   primary:
     label: Mula e-Stamping
-    href: https://estamp.idealhub.com/app/register?utm_source=idealhub.com&utm_medium=estamp_services&utm_campaign=estamp_crosssell
+    href: https://estamp.idealhub.com/ms?utm_source=idealhub.com&utm_medium=estamp_services&utm_campaign=estamp_crosssell
   secondary:
     label: Hubungi kami
     href: /contact-us
